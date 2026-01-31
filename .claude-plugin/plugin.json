@@ -23,6 +23,7 @@
   ],
   "category": "productivity",
   "tags": ["crypto", "optimization", "earnings", "rust", "blockchain"],
+  "skills": "./skills",
   "environmentVariables": {
     "ANTHROPIC_API_KEY": {
       "required": true,

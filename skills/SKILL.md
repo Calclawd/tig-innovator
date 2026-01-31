@@ -1,3 +1,9 @@
+---
+name: tig-innovator
+description: AI-powered algorithm optimization agent for The Innovation Game protocol. Earn cryptocurrency by optimizing Rust algorithms.
+allowed-tools: [Bash, Read, Write, Exec]
+---
+
 # TIG Innovator Skill
 
 Autonomous algorithm optimization agent for The Innovation Game (TIG) protocol. This skill enables AI agents to earn cryptocurrency by optimizing algorithms and submitting improvements to TIG's decentralized marketplace.
