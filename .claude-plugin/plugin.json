@@ -6,7 +6,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/daydreamsai/skills-market"
+    "url": "https://github.com/Calcutatator/tig-innovator"
   },
   "homepage": "https://tig.foundation",
   "keywords": [
@@ -123,8 +123,8 @@
   },
   "installation": {
     "steps": [
-      "git clone https://github.com/daydreamsai/skills-market",
-      "cd skills-market/tig-innovator",
+      "git clone https://github.com/Calcutatator/tig-innovator",
+      "cd tig-innovator",
       "bun install",
       "bun run build",
       "export ANTHROPIC_API_KEY=your-key"
@@ -152,8 +152,8 @@
     }
   },
   "support": {
-    "documentation": "https://github.com/daydreamsai/skills-market/tree/main/tig-innovator",
+    "documentation": "https://github.com/Calcutatator/tig-innovator",
     "tig_docs": "https://docs.tig.foundation",
-    "issues": "https://github.com/daydreamsai/skills-market/issues"
+    "issues": "https://github.com/Calcutatator/tig-innovator/issues"
   }
 }
