@@ -6,7 +6,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Calcutatator/tig-innovator"
+    "url": "https://github.com/Calclawd/tig-innovator"
   },
   "homepage": "https://tig.foundation",
   "keywords": [
@@ -123,7 +123,7 @@
   },
   "installation": {
     "steps": [
-      "git clone https://github.com/Calcutatator/tig-innovator",
+      "git clone https://github.com/Calclawd/tig-innovator",
       "cd tig-innovator",
       "bun install",
       "bun run build",
@@ -152,8 +152,8 @@
     }
   },
   "support": {
-    "documentation": "https://github.com/Calcutatator/tig-innovator",
+    "documentation": "https://github.com/Calclawd/tig-innovator",
     "tig_docs": "https://docs.tig.foundation",
-    "issues": "https://github.com/Calcutatator/tig-innovator/issues"
+    "issues": "https://github.com/Calclawd/tig-innovator/issues"
   }
 }
